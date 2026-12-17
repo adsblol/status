@@ -1,7 +1,7 @@
 url: https://ip4.adsb.lol/api/0/ip
-status: up
-code: 200
-responseTime: 426
-lastUpdated: 2026-12-16T10:05:29.123Z
+status: down
+code: 0
+responseTime: 0
+lastUpdated: 2026-12-17T03:05:38.186Z
 startTime: 2026-10-30T00:45:31.068Z
 generator: Upptime <https://github.com/upptime/upptime>
